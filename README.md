@@ -2,7 +2,7 @@
 
 **Un assistant cuisine qui t'aide à faire tes courses avec un budget fixe, à suivre ce qu'il reste dans tes placards et à cuisiner avec.**
 
-👉 **[Essayer la démo](https://respectmmo-oss.github.io/chef-de-poche2/)** (application web installable sur téléphone)
+👉 **[Essayer la démo](https://soumah42.github.io/chef-de-poche2/)** (application web installable sur téléphone)
 
 ## Le problème
 
@@ -31,7 +31,7 @@ Faire ses courses avec un budget serré, c'est jongler entre les prix, ce qu'on 
 ## Lancer en local
 
 ```bash
-git clone https://github.com/respectmmo-oss/chef-de-poche2.git
+git clone https://github.com/soumah42/chef-de-poche2.git
 cd chef-de-poche2
 python -m http.server 8000   # puis ouvrir http://localhost:8000
 ```
